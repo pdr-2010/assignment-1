@@ -1,0 +1,5 @@
+s1=('Hello,')
+s2=('Ranjith')
+s3=('PD')
+s4=("welcome to the python program")
+print(s1,s2,s3,s4)
